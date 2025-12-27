@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Donuts - Sweet Bakery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Sweet Bakery</a>
+        <div class="collapse navbar-collapse show">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="donut.html">Donuts</a></li>
+                <li class="nav-item"><a class="nav-link" href="cookies.html">Cookies</a></li>
+                <li class="nav-item"><a class="nav-link" href="macaron.html">Macarons</a></li>
+                <li class="nav-item"><a class="nav-link" href="panier.html">Panier</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- TITRE -->
+<section class="container my-5 text-center">
+    <h1 class="fw-bold">Nos Donuts</h1>
+    <p class="text-muted">Des donuts moelleux et gourmands 🍩</p>
+</section>
+
+<!-- FILTRE -->
+<section class="container mb-4 text-center">
+    <button class="btn btn-outline-pink m-1" onclick="filtrer('all')">Tous</button>
+    <button class="btn btn-outline-pink m-1" onclick="filtrer('choco')">Chocolat</button>
+    <button class="btn btn-outline-pink m-1" onclick="filtrer('fruit')">Fruits</button>
+</section>
+
+<!-- PRODUITS -->
+<section class="container">
+    <div class="row g-4" id="donuts">
+
+        <div class="col-md-3 donut choco">
+            <div class="card h-100">
+                <img src="donut_chocolat_noir.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Chocolat</h5>
+                    <p class="fw-bold text-danger">15 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Chocolat', 15)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 donut choco">
+            <div class="card h-100">
+                <img src="donut_oreo.jpeg" class="card-img-top" >
+                <div class="card-body text-center">
+                    <h5>Donut Oreo</h5>
+                    <p class="fw-bold text-danger">15 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Chocolat', 15)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 donut fruit">
+            <div class="card h-100">
+                <img src="donut_fraise.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Fraise</h5>
+                    <p class="fw-bold text-danger">14 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Fraise', 14)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 donut choco">
+            <div class="card h-100">
+                <img src="donut_caramel.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Caramel</h5>
+                    <p class="fw-bold text-danger">16 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Caramel', 16)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 donut choco">
+            <div class="card h-100">
+                <img src="donut_lotus.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Lotus</h5>
+                    <p class="fw-bold text-danger">13 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Citron', 13)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 donut fruit">
+            <div class="card h-100">
+                <img src="donut_cerise.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Cerise</h5>
+                    <p class="fw-bold text-danger">13 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Citron', 13)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 donut fruit">
+            <div class="card h-100">
+                <img src="donut_blueberry.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Blueberry</h5>
+                    <p class="fw-bold text-danger">13 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Citron', 13)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 donut fruit">
+            <div class="card h-100">
+                <img src="donut_citron.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Donut Citron</h5>
+                    <p class="fw-bold text-danger">13 DH</p>
+                    <button class="btn btn-pink" onclick="ajouterPanier('Donut Citron', 13)">Ajouter</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-4 mt-5">
+    © 2025 - Sweet Bakery
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

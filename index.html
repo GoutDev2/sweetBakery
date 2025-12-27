@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sweet Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+        <img src="logo.jpeg" alt="logo" class="logo">
+        <a class="navbar-brand fw-bold" href="index.html"> Sweet Bakery</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="donut.html">Donuts</a></li>
+                <li class="nav-item"><a class="nav-link" href="cookies.html">Cookies</a></li>
+                <li class="nav-item"><a class="nav-link" href="macaron.html">Macarons</a></li>
+                <li class="nav-item"><a class="nav-link" href="panier.html">Panier</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero d-flex align-items-center text-center">
+    <div class="container">
+        <h1 class="fw-bold">Des douceurs faites avec amour</h1>
+        <p class="lead">Donuts, cookies, brownies et macarons artisanaux</p>
+        <a href="#categories" class="btn btn-pink btn-lg mt-3">Découvrir nos douceurs</a>
+    </div>
+</section>
+
+<!-- ========== CATEGORIES ========== -->
+<section id="categories" class="container my-5">
+    <h2 class="text-center mb-4">Nos spécialités</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+    <div class="category-card text-center">
+        <img src="donut_acc.jpeg" alt="Donuts">
+        <h4>Donuts</h4>
+        <a href="donut.html" class="btn btn-outline-pink">
+            Voir
+        </a>
+    </div>
+</div>
+
+
+        <div class="col-md-4">
+            <div class="category-card text-center">
+                <img src="cookies_acc.jpeg" alt="Cookies">
+                <h4>Cookies</h4>
+                <a href="cookies.html" class="btn btn-outline-pink">Voir</a>
+            </div>
+        </div>
+
+      
+        <div class="col-md-4">
+            <div class="category-card text-center">
+                <img src="macaron_acc.jpeg" alt="Macarons">
+                <h4>Macarons</h4>
+                <a href="macaron.html" class="btn btn-outline-pink">Voir</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== PRODUITS POPULAIRES ========== -->
+<section class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Produits populaires</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="donut_chocolat_noir.jpeg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Donut chocolat</h5>
+                        <p class="fw-bold text-danger">15 DH</p>
+                        <button class="btn btn-pink">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="cookies_classique.jpeg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Cookie Classique</h5>
+                        <p class="fw-bold text-danger">10 DH</p>
+                        <button class="btn btn-pink">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="macaron_caramel.jpeg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Macaron Caramel</h5>
+                        <p class="fw-bold text-danger">5 DH</p>
+                        <button class="btn btn-pink">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== AVANTAGES ========== -->
+<section class="container my-5">
+    <div class="row text-center">
+        <div class="col-md-4">
+            <h4>🍩 Fait maison</h4>
+            <p>Produits frais chaque jour</p>
+        </div>
+        <div class="col-md-4">
+            <h4>🚚 Livraison rapide</h4>
+            <p>Disponible dans votre ville</p>
+        </div>
+        <div class="col-md-4">
+            <h4>❤️ Qualité garantie</h4>
+            <p>Ingrédients soigneusement sélectionnés</p>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-dark text-white text-center p-4">
+    © 2025 - Sweet Bakery
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookies - Sweet Bakery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Sweet Bakery</a>
+        <div class="collapse navbar-collapse show">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="donut.html">Donuts</a></li>
+                <li class="nav-item"><a class="nav-link active" href="cookies.html">Cookies</a></li>
+                <li class="nav-item"><a class="nav-link" href="macaron.html">Macarons</a></li>
+                <li class="nav-item"><a class="nav-link" href="panier.html">Panier</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== TITRE ========== -->
+<section class="container my-5 text-center">
+    <h1 class="fw-bold">Nos Cookies</h1>
+    <p class="text-muted">Des cookies croustillants à l’extérieur et fondants à l’intérieur 🍪</p>
+</section>
+
+<!-- ========== FILTRES ========== -->
+<section class="container mb-4 text-center">
+    <button class="btn btn-outline-pink m-1" onclick="filtrerCookies('all')">Tous</button>
+    <button class="btn btn-outline-pink m-1" onclick="filtrerCookies('box')">Box</button>
+    
+</section>
+
+<!-- ========== PRODUITS ========== -->
+<section class="container">
+    <div class="row g-4" id="cookies">
+
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_caramel.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Caramel</h5>
+                    <p class="fw-bold text-danger">12 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Caramel', 12)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_red_velvet.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Framboise</h5>
+                    <p class="fw-bold text-danger">14 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Framboise', 14)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_classique.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Classique</h5>
+                    <p class="fw-bold text-danger">10 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Classique', 10)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_flocon_d'avoine.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Flocon d'avoine</h5>
+                    <p class="fw-bold text-danger">16 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Flocon avoine', 16)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_lotus.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Lotus</h5>
+                    <p class="fw-bold text-danger">15 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie lotus', 15)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_matcha.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Matcha</h5>
+                    <p class="fw-bold text-danger">17 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Matcha', 17)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div><div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_choco_noir.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Choco Noir</h5>
+                    <p class="fw-bold text-danger">15 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Choco Noir', 15)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie all">
+            <div class="card h-100">
+                <img src="cookies_oreo.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Cookie Oreo</h5>
+                    <p class="fw-bold text-danger">14 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Cookie Oreo', 14)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie box">
+            <div class="card h-100">
+                <img src="box_delight.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Box Delight</h5>
+                    <p class="fw-bold text-danger">75 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Box Delight', 75)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie box">
+            <div class="card h-100">
+                <img src="box_lovers.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Lovers Box</h5>
+                    <p class="fw-bold text-danger">80 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Lovers Box', 80)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-3 cookie box">
+            <div class="card h-100">
+                <img src="box_prestige.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Prestige Box</h5>
+                    <p class="fw-bold text-danger">150 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Prestige Box', 150)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 cookie box">
+            <div class="card h-100">
+                <img src="family_box.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Family Box</h5>
+                    <p class="fw-bold text-danger">270 DH</p>
+                    <button class="btn btn-pink"
+                        onclick="ajouterPanier('Family Box', 270)">
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+       
+
+
+
+
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-dark text-white text-center p-4 mt-5">
+    © 2025 - Sweet Bakery
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
